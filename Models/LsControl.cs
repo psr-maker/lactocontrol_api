@@ -39,5 +39,39 @@ namespace LactoSurControl_web.Models
             public DateTime Expiry { get; set; }
             public int ResendCount { get; set; }
         }
+        public class DealerchangeHistory
+        {
+            [Key]
+            public int Id { get; set; }
+
+            public int UserId { get; set; }
+
+            [Required]
+            [MaxLength(100)]
+            public string Name { get; set; } 
+
+            public DateTime Date { get; set; }
+
+            [MaxLength(100)]
+            public string Dealer1 { get; set; } 
+
+            [MaxLength(100)]
+            public string Dealer2 { get; set; } 
+
+            [MaxLength(100)]
+            public string Dealer3 { get; set; }
+        }
+        //********************************************
+
+        public class DealerChangeHistoryDto
+        {
+            public int UserId { get; set; }
+
+            public string Dealer1 { get; set; }
+
+            public string Dealer2 { get; set; }
+
+            public string Dealer3 { get; set; } 
+        }
     }
 }

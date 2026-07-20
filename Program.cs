@@ -4,7 +4,6 @@ using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.IdentityModel.Tokens;
 using System.Text;
-using LactoSurControl_web.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -96,7 +95,6 @@ builder.Services.AddCors(options =>
             .AllowAnyMethod();
     });
 });
-builder.Services.AddSingleton<SerialPortService>();
 var app = builder.Build();
 
 if (app.Environment.IsDevelopment())

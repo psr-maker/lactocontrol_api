@@ -12,7 +12,8 @@ namespace LactoSurControl_web.DB_Context
 
         public DbSet<Users> Users { get; set; }
         public DbSet<Otp> Otp { get; set; }
+        public DbSet<DealerchangeHistory> DealerchangeHistory { get; set; }
 
-      
+
     }
 }
