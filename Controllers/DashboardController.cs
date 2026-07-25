@@ -112,6 +112,16 @@ namespace LactoSurControl_web.Controllers
 
         }
 
+        // GET: api/Dashboard/history/5
+        [HttpGet("userhistory/{userId}")]
+        public async Task<IActionResult> GetHistory(int userId)
+        {
+            var history = await _context.DealerchangeHistory
+                .Where(x => x.UserId == userId)
+                .OrderByDescending(x => x.Date)
+                .ToListAsync();
 
+            return Ok(history);
+        }
     }
 }
